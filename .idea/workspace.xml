@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5b0dba3d-1d68-4c77-8bb3-84b8e578d04b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../CoreJavaPracticeProject/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../CoreJavaPracticeProject/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../CoreJavaPracticeProject/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../CoreJavaPracticeProject/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../December2025/src/main/java/org/example/CountVowels.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../December2025/src/main/java/org/example/Factorial.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../December2025/src/main/java/org/example/FindSecondLargestNum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../December2025/src/main/java/org/example/Palindrome.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../December2025/src/main/java/org/example/PrintNumbers.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../December2025/src/main/java/org/example/ReverseString.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/AllEmpSalaryMoreThousand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/EmpRatingDescending.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/FilterGenderFemale.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/FilterNewJoiner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/GroupOfAllEmpByGender.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/MainEmp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/MaxRatingEmp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/MaxSalaryEmp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/MinRatingEmp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/MinSalaryEmp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/SortEmpByRating.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/SortingByRatingAndSalary.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/java/org/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProject/src/main/resources/hibernate.cfg.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProjectOwn/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProjectOwn/src/main/java/org/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HibernateProjectOwn/src/main/resources/HibernateConfiguration.cfg.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/Java__8.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Collection/ChangeACollectionToAnArray.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Collection/CompareElementsInCollection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Collection/ConvertArrayToCollection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Collection/FindMaxElement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Collection/GetElementsOfLinkedList.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Collection/LinkedListClearMethod.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Collection/PrintArrayList.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/LambdaExpression/Demo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/CheckExitKeyAndValue.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/ExtractValueFromKey.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/FirstSecondThirdMostFrequentCharacter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/FirstSecondThirdMostFrequentElement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/FourWaysToCreateHashmap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/FrequencyOfEachCharacter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/FrequencyOfEachElement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/KeyValueMapping.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/ListOfKeysValuesEntries.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/MedicinesExpDate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/RemoveAllEntries.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/RemoveKeyValuePairFromHashmap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/StudentNameMark.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/ThreePutMethodsUsed.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Map/UpdateExitValueWithNewValue.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/Candy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/Coin.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/Die.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/Dog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/Dog1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/Dog123.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/Person0.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/Person1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/PersonClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/PersonSuperCall.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/Pet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/SeyHello.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/Store.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/OOPSBasedQuestion/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/ConvertListStringToSetString.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/ConvertListToMap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/CountFemaleEmp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/CountHowManyStringsStartWithA.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/EmployeeNameStartWithR.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/FilterEmployeesBySalary.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/FindAverageSalary.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/FindEvenNumbers.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/FindFirstElementWhoseSalaryGrater100000.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/FindHighestSalaryEmployee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/FindLongestString.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/GroupEmployeesByDepartment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/JoinStrings.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/ListOfEmpNames.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/MainEmpList.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/PartitionEmployeesBySalary.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Java__8/src/Stream/SortEmployeesBySalary.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenProject/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenProject/src/main/java/Rushi.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenProject/src/main/java/com/map/Answer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenProject/src/main/java/com/map/MapDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenProject/src/main/java/com/map/Question.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenProject/src/main/java/org/example/Address.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenProject/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenProject/src/main/java/org/example/Certificates.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenProject/src/main/java/org/example/EmDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenProject/src/main/java/org/example/FetchDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenProject/src/main/java/org/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MavenProject/src/main/resources/hibernate.cfg.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NewRevision/src/main/java/org/example/EvenOdd.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NewRevision/src/main/java/org/example/Factorial.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NewRevision/src/main/java/org/example/FibonacciProgram.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NewRevision/src/main/java/org/example/HelloWorldProgram.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NewRevision/src/main/java/org/example/MaxArrayProgram.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NewRevision/src/main/java/org/example/PrimeNumberProgram.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NewRevision/src/main/java/org/example/PrintPersonDetails.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NewRevision/src/main/java/org/example/ReverseArrayProgram.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../NewRevision/src/main/java/org/example/SwapTwoNumbers.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ProjectTesting/src/main/java/MathProgram.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../ProjectTesting/src/test/java/TestMathProgram.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringProgram2/src/main/java/org/example/SpringConfigFile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringProgram2/src/main/java/org/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringProgram2/src/main/resources/SpringConfigFile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringProgram3/src/main/java/in/sp/beans/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringProgram3/src/main/resources/applicationContext.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringProgram5/src/main/java/org/example/in/sp/bean/Address.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringProgram5/src/main/java/org/example/in/sp/bean/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../SpringProgram5/src/main/resources/applicationContext.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/applicationContext.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Test JDBC/Test JDBC.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Test JDBC/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../UnitTesting/src/main/java/org/example/MathClassProgram.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../UnitTesting/src/test/java/Service/MathClassTesting.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/AbstractionProgramming/AbstractClass.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/AbstractionProgramming/AbstractionExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/AbstractionProgramming/AnimalCall.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/AbstractionProgramming/BankApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/AbstractionProgramming/BankExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/AbstractionProgramming/Banking.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/AbstractionProgramming/NewBankApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/AbstractionProgramming/VehicleExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/AbstractionProgramming/mainVehicle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/AccessModifiers/A.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/AccessModifiers/AccessModifiersInJava.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/AccessModifiers/CanConstructorPrivate.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/AllDTypeExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/AdditionOfOddOrEvenIndexNumbers.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/ArrWithLoop.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/CopyArray.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/CopyArray2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/FindDuplicateElement.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/FirstArrayProgram.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/NewRotateArray.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/RotateArray.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/SecondArrayProgram.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/SortAnArrayAscendingOrder.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/Studentinfo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/invertPattern.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/reverseArray.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Array/starPattern.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayPatternPrograms/InvertedRightAnglePattern.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayPatternPrograms/InvertedTrianglePattern.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayPatternPrograms/LeftTrianglePattern.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayPatternPrograms/NumberPattern.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayPatternPrograms/PyramidPattern.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayPatternPrograms/RightAnglePattern.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayPatternPrograms/RightAngleTriangle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayWithLoops/ArraySorting.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayWithLoops/ExampleWithSortFunction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayWithLoops/MoviesByRating.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayWithLoops/MultiplicationOfArrayOfAllElement.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayWithLoops/MultiplicationOfArrayOfAllElement.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayWithLoops/StudentsMarks.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ArrayWithLoops/SumOfArrayElements.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/DuplicateNum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Encapsulation/BalanceTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/Assignments/CheckPosNegNumber.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/Assignments/CheckVowelOrConsonant.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/Assignments/CompareFloatUpToThreeDec.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/Assignments/DaysInMonth.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/Assignments/InfoOfMarathwada.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/Assignments/LeapYear.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/Assignments/MethodAdd.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/Assignments/OddEven.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/Assignments/QuadraticEquationSolve.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/Assignments/UsingMethodPerformSomeOperation.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/Assignments/Vidhansabha.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/Assignments/WeekDayName.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/Maincar.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/OnlineShopingDiscountUsingIfElse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/RestorantMenuUsingSwitchCase.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/StudentGradeEvaluationUsingIfElse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Flowcontrol/SwitchCaseAssignment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/HierarchicalInheritancePrograms/DeviceExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/HierarchicalInheritancePrograms/MediaaExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/HierarchicalInheritancePrograms/question1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/HierarchicalInheritancePrograms/question2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/HierarchicalInheritancePrograms/question3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/HierarchicalInheritancePrograms/question4.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/HierarchicalInheritancePrograms/question5.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/HierarchicalInheritancePrograms/question6.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/HierarchicalInheritancePrograms/question7.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/HierarchicalInheritancePrograms/question8.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Interfaces/IntroToInterface.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Interfaces/School.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Interfaces/TestCalculator.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Interfaces/TestLogger.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Interfaces/TestMathUtil.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Interfaces/TestPet.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Interfaces/TestShape.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Interfaces/TestSmartPhone.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Interfaces/TestVehicle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/JavaBasicProgramPractice/CreationOfMethod.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/JavaBasicProgramPractice/HowToAccessMethodUsingObject.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/JavaBasicProgramPractice/JavaFirst.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/JavaBasicProgramPractice/PracticeOnMethod.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/JavaBasicProgramPractice/PracticeOnMethodCalling.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/JavaBasicProgramPractice/Program01.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/JavaBasicProgramPractice/Program02.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/JavaBasicProgramPractice/TakeTwoVarAndSum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/JavaBasicProgramPractice/VariableWidningAndNarrowingPractice.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/JavaBasicProgramPractice/variablepractice.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Login.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Loops/CheckLeapYear.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Loops/EvenNumUserSpecifiedRange.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Loops/FirstTenNaturalNumber.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Loops/HalfPyramidWithNumber.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Loops/InvertedHalfPyramidWithNumber.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Loops/InvertedPatternPrinting.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Loops/PatternPrinting.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Loops/PrimeNumber.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Loops/PrintingEvenNumbers.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Loops/SumAndAvgOfNaturalNumber.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Loops/SumOfEvenNumbers.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Loops/SumOfNaturalNumber.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Loops/TableProgram.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/BankAccountSystem.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/ECommercePlatform.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/EducationSystem.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/HospitalManagement.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/Test1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/Test2Account.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/VehicleSystem.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/question1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/question10.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/question2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/question3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/question4.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/question5.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/question6.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/question7.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/question8.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/question9.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/MultiLevelInheritancePrograms/schoolSystem.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/NewOne/AddSub.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/NewOne/Addition.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/NewOne/inputFromUser.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/NewOne/operationOnInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/NewOne/subtraction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ObjectClass/EqualsMethod/CompareTwoString.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ObjectClass/EqualsMethod/EqualsExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ObjectClass/EqualsMethod/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ObjectClass/HashCodeMethod/Car.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ObjectClass/HashCodeMethod/Employee.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ObjectClass/HashCodeMethod/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ObjectClass/ToStringMethod/ArrayOfBook.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ObjectClass/ToStringMethod/Book.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ObjectClass/ToStringMethod/Car.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ObjectClass/ToStringMethod/JavaBook.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ObjectClass/ToStringMethod/Laptop.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ObjectClass/ToStringMethod/MultipleBooks.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/ObjectClass/ToStringMethod/PersonAndEmp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/OperatorPrograms/AssiOnLargeThreeNum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/OperatorPrograms/FirstOperatorProgram.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/P1/same.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/P1/same2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/P1/same3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/P2/diff1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverLoadingCompileTime/College.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverLoadingCompileTime/Employee.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverLoadingCompileTime/MainMethod.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverLoadingCompileTime/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverLoadingCompileTime/Test1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverridingRunTime/BankAccount.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverridingRunTime/BasicOverride.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverridingRunTime/CovariantReturnType.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverridingRunTime/CovariantReturnType2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverridingRunTime/LoanTypes.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverridingRunTime/MainVehicle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverridingRunTime/NumberInteger.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverridingRunTime/RuleNo8.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverridingRunTime/RuleNo9.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Polymorphism/OverridingRunTime/Test1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/PracticeOnProject/src" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Project/LibraryManagementSystem.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/SingleInheritanceAssignments/AccountBank.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/SingleInheritanceAssignments/Animal.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/SingleInheritanceAssignments/ArraySort.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/SingleInheritanceAssignments/Inheritance1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/SingleInheritanceAssignments/Inheritance2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/SingleInheritanceAssignments/Inheritance3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/SingleInheritanceAssignments/Inheritance4.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/SingleInheritanceAssignments/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/SingleInheritanceAssignments/TakeInputForAdd.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/SingleInheritanceAssignments/car11.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/SingleInheritanceAssignments/empManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/SingleInheritanceAssignments/vehiclee.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Singleton.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/StarPatterProgram/HalfPyramid.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/StarPatterProgram/HalfPyramidWithNumber.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/StarPatterProgram/HolloReactangle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/StarPatterProgram/InvertedHalfPyramid.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/StarPatterProgram/InvertedHalfPyramid2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/StarPatterProgram/InvertedHalfPyramidWithNumber.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/StarPatterProgram/InvertedHalfPyramidWithNumber2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/StarPatterProgram/StarReactangle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Static/StaticVariable/BankAccount.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Static/StaticVariable/CountEmployee.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Static/StaticVariable/DefaultValueOfStaticVariable.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Static/StaticVariable/NewStudents.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Static/StaticVariable/ObjectCounter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Static/StaticVariable/SharedStatic.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Static/StaticVariable/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Static/StaticVariable/Test.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/StringSwap.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/StringSwapWithoutTemp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Strings/ConcatinateStrings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Strings/InbuiltStringMethods.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Strings/StringBuilderFunction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Strings/StringInputFromUser.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Swaping/SwapFirstandLastElements.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Swaping/SwapSeat.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Swaping/SwapValueUsing3rdVariable1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Swaping/SwapValueUsing3rdVariable2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Swaping/SwapValueUsing3rdVariable3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Swaping/SwapValueUsing3rdVariable4.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Swaping/SwapValueUsing3rdVariable5InputFromUser.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Swaping/SwapValueUsing3rdVariable6.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Swaping/SwapWithout3rdVariable/SwapAge.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Swaping/SwapWithout3rdVariable/SwapAgeTakeInputFromUser.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/Swaping/SwapWithout3rdVariable/SwapValue1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/TypeCasting/Downcasting/TestAnimal.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/TypeCasting/Upcasting/Addition.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/TypeCasting/Upcasting/BankAccountTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/TypeCasting/Upcasting/BankTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/TypeCasting/Upcasting/PaymentTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/TypeCasting/Upcasting/TestAnimal.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/TypeCasting/Upcasting/TestEmployee.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/TypeCasting/Upcasting/TestParent.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/TypeCasting/Upcasting/TestPerson.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/TypeCasting/Upcasting/TestShape.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/TypeCasting/Upcasting/TestVehicle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/TypeCasting/Upcasting/VehiclesTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/VariableTypes/instanceVariable.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/VariableTypes/localvariable.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/VariableTypes/staticVariable.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/ConstructorChaining/ABC.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/ConstructorChaining/ConstructorChainingDemo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/ConstructorChaining/ConstructorChainingExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/ConstructorChaining/RectangleCal.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/ConstructorChaining/Studentss.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/ConstructorChaining/Teacher.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/ConstructorChaining/childClass.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/ConstructorChaining/constChain.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/ConstructorChaining/parentchild.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/ConstructorChaining/person1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/ConstructorChaining/sss.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/ConstructorOverloading.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/DefaultConstructorExample1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/IntroToConstructor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/IntroToConstructorChaining.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/Multilevel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/ParameterizedConstructor1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/PrivateConstructor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/TypesOfConstructor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/constructorNotes.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/defaultValues.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/studentInfo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/constructor/typess.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/object.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PracticeOnProject/src/override/methodOverrideWithSuperKeyword.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3ENt6dfo71797E3jBbR5QvjcXsO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature-branch&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/RUSHIKESH CHEPTE/IdeaProjects/SpringPrograms/src/main/java/org/example/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.Main" />
+      <module name="SpringPrograms" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5b0dba3d-1d68-4c77-8bb3-84b8e578d04b" name="Changes" comment="" />
+      <created>1780030681045</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780030681045</updated>
+    </task>
+    <servers />
+  </component>
+</project>

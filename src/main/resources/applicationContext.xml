@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean class="org.example.Student" id="stdId1">
+        <property name="name" value="Deepak"/>
+        <property name="rollno" value="101"/>
+        <property name="email" value="deepak@gmail.com"/>
+    </bean>
+
+    <bean class="org.example.Student" id="stdId2">
+        <property name="name" value="Rushi"/>
+        <property name="rollno" value="102"/>
+        <property name="email" value="rushi@gmail.com"/>
+    </bean>
+
+    <bean class="org.example.Employee" id="empId1">
+        <property name="empName" value="Sumti"/>
+        <property name="empType" value="Full-Time"/>
+        <property name="empId" value="150"/>
+        <property name="phone" value="7666672623"/>
+    </bean>
+</beans>
